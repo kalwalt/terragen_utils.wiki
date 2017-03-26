@@ -20,5 +20,6 @@ ___
   [df3e4808]: Installation.md "Installation"
   [6ced4e97]: Importing.md "Importing"
   [842d6267]: Exporting.md "Exporting"
----
+
+___
 [![Please donate](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.me/walterperdan)
