@@ -9,6 +9,9 @@ You can also set different `BaseHeight` and `HeightScale` values, and here is al
 
 #### import Tiles
 
+This option is only in the `dev` branch:
+https://github.com/kalwalt/terragen_utils/tree/dev
+
 With this option other settings will appear:
 
 - `number tiles`:  choose the number of tiles to be imported

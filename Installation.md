@@ -3,6 +3,10 @@
 To install the addon you can dowmload the zip package from:
 https://github.com/kalwalt/terragen_utils
 
+Choose the `dev` or `master` branch.
+
+Switch to the `dev` branch if you want the tiling import feature.
+
 click on the green button `Clone or download`:
 
 ![download](images/download_addon_by_github.png)
